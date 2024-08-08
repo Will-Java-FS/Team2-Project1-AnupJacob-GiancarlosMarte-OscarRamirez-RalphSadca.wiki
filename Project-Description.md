@@ -24,9 +24,9 @@ The ecommerce application, built with ReactJS and Spring with PostgreSQL for the
 3. Adding a Product by Admin
 * Description: Verify that an admin can add a new product.
 * Steps:
-Log in as an admin.
-> Send a POST request to the endpoint for adding a new product.
-> Include product details in the request body (name, price, description, category).
+ * Log in as an admin.
+ * Send a POST request to the endpoint for adding a new product.
+ * Include product details in the request body (name, price, description, category).
 * Expected Result: The product should be added to the database, and the response should include the details of the newly added product.
 
 4. Adding Products to the Shopping Cart for User
