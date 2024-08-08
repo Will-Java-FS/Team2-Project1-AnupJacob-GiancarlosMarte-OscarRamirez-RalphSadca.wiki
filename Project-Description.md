@@ -13,13 +13,13 @@ The ecommerce application, built with ReactJS and Spring with PostgreSQL for the
 - React
 
 ### Test Case
--Get all product
--get all items by categories
--adding a product by admin
--adding products to the shopping cart for users
--user register feature
--user login feature
--get all categories
--get all order
--get all order by user
--
+* Get all product
+* get all items by categories
+* adding a product by admin
+* adding products to the shopping cart for users
+* user register feature
+* user login feature
+* get all categories
+* get all order
+* get all order by user
+
